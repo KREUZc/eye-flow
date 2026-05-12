@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Privacy Policy for Eye Flow Chrome Extension">
+    <title>Privacy Policy — Eye Flow</title>
+    <style>
+        :root {
+            --bg-color: #f9fafb;
+            --text-color: #1f2937;
+            --heading-color: #111827;
+            --link-color: #2563eb;
+            --link-hover: #1d4ed8;
+            --border-color: #e5e7eb;
+            --code-bg: #f3f4f6;
+            --code-color: #ef4444;
+            --font-sans: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 0;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 3rem auto;
+            padding: 3rem 4rem;
+            background-color: #ffffff;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            border-radius: 0.5rem;
+        }
+
+        h1, h2, h3, h4 {
+            color: var(--heading-color);
+            margin-top: 2.5rem;
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+
+        h1 {
+            font-size: 2.25rem;
+            margin-top: 0;
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 0.75rem;
+            margin-bottom: 1.5rem;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 0.5rem;
+        }
+
+        p {
+            margin-top: 0;
+            margin-bottom: 1.25rem;
+        }
+
+        a {
+            color: var(--link-color);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+            color: var(--link-hover);
+        }
+
+        ul, ol {
+            margin-top: 0;
+            margin-bottom: 1.25rem;
+            padding-left: 1.5rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+        }
+
+        hr {
+            border: 0;
+            border-top: 1px solid var(--border-color);
+            margin: 2.5rem 0;
+        }
+
+        code {
+            background-color: var(--code-bg);
+            color: var(--code-color);
+            padding: 0.2em 0.4em;
+            border-radius: 0.25rem;
+            font-size: 0.875em;
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+        }
+
+        strong {
+            font-weight: 600;
+            color: var(--heading-color);
+        }
+        
+        .last-updated {
+            color: #6b7280;
+            font-style: italic;
+            margin-bottom: 2rem;
+        }
+        
+        @media (max-width: 640px) {
+            .container {
+                margin: 0;
+                border-radius: 0;
+                box-shadow: none;
+                padding: 2rem 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Privacy Policy — Eye Flow</h1>
+        
+        <p class="last-updated"><strong>Last updated: 2026-05-12</strong></p>
+
+        <p>Eye Flow is a free Chrome extension that delivers the 20-20-20 eye-break rhythm. This policy explains what data we handle and how.</p>
+
+        <p>The short version: <strong>we don't collect any data</strong>.</p>
+
+        <hr>
+
+        <h2>Information we collect</h2>
+
+        <p><strong>None.</strong></p>
+
+        <p>Eye Flow does not collect, store, transmit, or share any personally identifiable information, health data, financial data, authentication data, personal communications, location data, web history, user activity, or website content.</p>
+
+        <p>We do not require an account. We do not ask for an email address. We do not generate or read any identifier that could be used to track you.</p>
+
+        <hr>
+
+        <h2>Information stored on your device</h2>
+
+        <p>Eye Flow stores the following information <strong>locally on your device only</strong>, using Chrome's <code>chrome.storage.local</code> API:</p>
+
+        <ul>
+            <li>Your settings (eye-break interval, break duration, skip-hold time, sound on/off, language preference)</li>
+            <li>Your timer state (when the current work session started, accumulated pause time, when the last break occurred)</li>
+            <li>Your "today's focus" task and task list — if you choose to enter them</li>
+        </ul>
+
+        <p>This data <strong>never leaves your device</strong>. It is not transmitted to any server. It is not sent to us. It is not sent to any third party. It is not used for analytics, telemetry, advertising, or any other purpose.</p>
+
+        <p>If you uninstall Eye Flow, this data is deleted automatically by Chrome.</p>
+
+        <hr>
+
+        <h2>Permissions we request, and why</h2>
+
+        <p>Eye Flow requests three Chrome permissions, each scoped strictly to the extension's single purpose:</p>
+
+        <ul>
+            <li><strong><code>alarms</code></strong> — to schedule the recurring 20-minute eye-break reminder using Chrome's low-power scheduling API.</li>
+            <li><strong><code>notifications</code></strong> — to deliver the break reminder when the popup is closed (which is the normal case, since you'll be working in another tab).</li>
+            <li><strong><code>storage</code></strong> — to remember your settings and timer state locally, so the extension behaves correctly across browser sessions.</li>
+        </ul>
+
+        <p>Eye Flow does <strong>not</strong> request <code>host_permissions</code> for any website. It cannot read or modify the content of any page you visit.</p>
+
+        <hr>
+
+        <h2>Network requests</h2>
+
+        <p>Eye Flow makes <strong>zero outbound network requests</strong> during normal operation. All code is bundled into the extension package; nothing is fetched from a remote server at runtime.</p>
+
+        <hr>
+
+        <h2>Third parties</h2>
+
+        <p>Eye Flow does not use any third-party analytics, advertising, telemetry, or SDK. There are no third parties involved.</p>
+
+        <hr>
+
+        <h2>Changes to this policy</h2>
+
+        <p>If we ever change the data practices of Eye Flow, we will update this page and bump the "Last updated" date at the top. Any change that would result in data collection will require an explicit opt-in from you and will be announced prominently in the extension's update notes.</p>
+
+        <hr>
+
+        <h2>Contact</h2>
+
+        <p>If you have questions about this policy or the extension's privacy practices, open an issue on the project's GitHub repository.</p>
+
+        <hr>
+
+        <h2>Plain-English summary</h2>
+
+        <ul>
+            <li>We don't know who you are.</li>
+            <li>We don't want to know who you are.</li>
+            <li>We can't see what websites you visit.</li>
+            <li>We can't see what you type.</li>
+            <li>We don't sell anything.</li>
+            <li>We don't talk to any servers.</li>
+            <li>The extension is free and stays free.</li>
+        </ul>
+
+        <p>That's the whole story.</p>
+    </div>
+</body>
+</html>

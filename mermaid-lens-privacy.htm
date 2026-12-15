@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mermaid Lens 隱私權政策 / Privacy Policy</title>
+<style>
+  body { max-width: 760px; margin: 40px auto; padding: 0 20px; font-family: "Microsoft JhengHei", "Segoe UI", sans-serif; line-height: 1.8; color: #1f2937; }
+  h1 { font-size: 28px; margin-bottom: 4px; }
+  h2 { font-size: 20px; margin-top: 32px; border-bottom: 1px solid #e5e7eb; padding-bottom: 6px; }
+  .meta { color: #6b7280; font-size: 14px; }
+  hr { margin: 48px 0; border: 0; border-top: 2px solid #c7d2fe; }
+  code { background: #f3f4f6; padding: 1px 5px; border-radius: 4px; }
+</style>
+</head>
+<body>
+
+<h1>Mermaid Lens 隱私權政策</h1>
+<p class="meta">最後更新：2026-12-15</p>
+
+<p>Mermaid Lens（以下稱「本套件」）是一個 Chrome 瀏覽器擴充功能，用途是把網頁上的 Mermaid 程式碼就地轉換並預覽為圖表。我們重視你的隱私：<strong>本套件不收集、不傳送、不出售任何個人資料或網頁內容。</strong></p>
+
+<h2>我們處理哪些資料</h2>
+<ul>
+  <li><strong>網頁內容與 Mermaid 程式碼：</strong>只有在你按下右鍵選單「以 Mermaid Lens 檢視圖表」，或啟用「自動取代原始碼」時，本套件才會在你的瀏覽器內讀取該頁面的程式碼區塊並渲染成圖表。所有處理都在本機完成，內容不會離開你的電腦。</li>
+  <li><strong>本機設定：</strong>本套件僅使用瀏覽器的擴充功能儲存空間（<code>chrome.storage.local</code>）保存一個布林值——你是否勾選「自動取代原始碼」。這個設定只存在你的瀏覽器中，不會同步或上傳。</li>
+  <li><strong>我們不收集：</strong>個人識別資訊、帳號、瀏覽紀錄、cookie、表單內容、位置、使用統計、錯誤回報或任何分析資料。本套件沒有後端伺服器、沒有帳號系統，也沒有任何第三方分析或廣告程式碼。</li>
+</ul>
+
+<h2>網路連線</h2>
+<p>本套件的圖表引擎（Mermaid.js）與壓縮函式庫（pako）皆隨套件打包，不從網路載入任何遠端程式碼；渲染、複製圖片、下載 PNG 均在本機完成，不產生網路請求。</p>
+<p>唯一的例外是你<strong>主動</strong>按下面板上的「另開 Mermaid Live」：本套件會開啟新分頁前往第三方網站 <code>mermaid.live</code>，並把目前的 Mermaid 程式碼以壓縮資料放在網址的 <code>#</code> 片段中，供該網站的編輯器讀取。此後的資料處理由該網站依其自身的隱私權政策負責，與本套件無關。若你不想把程式碼帶到外部網站，請不要使用此按鈕。</p>
+
+<h2>權限說明</h2>
+<ul>
+  <li><code>contextMenus</code>：建立右鍵選單項目。</li>
+  <li><code>activeTab</code>、<code>scripting</code>：僅在你按下選單項目時存取目前分頁，並在必要時補注入內容腳本。</li>
+  <li><code>storage</code>：保存上述單一設定。</li>
+  <li>內容腳本於所有網址執行：因為 Mermaid 程式碼可能出現在任何網站。內容腳本不讀取表單與 cookie，也不傳送任何頁面內容。</li>
+</ul>
+
+<h2>資料分享</h2>
+<p>由於不收集資料，本套件不會與任何第三方分享、出售或轉移使用者資料。</p>
+
+<h2>兒童隱私</h2>
+<p>本套件不針對 13 歲以下兒童，也不會蒐集任何人的個人資料。</p>
+
+<h2>政策變更</h2>
+<p>若政策有重大變更，我們會更新本頁的「最後更新」日期，並在套件更新說明中提醒。</p>
+
+<h2>聯絡方式</h2>
+<p>若對本隱私權政策有任何疑問，歡迎隨時透過 Chrome 線上應用程式商店之支援頁面與我們聯繫。</p>
+
+<hr>
+
+<h1>Mermaid Lens Privacy Policy</h1>
+<p class="meta">Last updated: 2026-12-15</p>
+
+<p>Mermaid Lens (the "Extension") is a Chrome extension that renders Mermaid code found on web pages as diagrams, in place. We respect your privacy: <strong>the Extension does not collect, transmit or sell any personal data or page content.</strong></p>
+
+<h2>What data we handle</h2>
+<ul>
+  <li><strong>Page content and Mermaid code:</strong> only when you choose "View with Mermaid Lens" from the context menu, or when you enable "Auto replace source", the Extension reads the code blocks on that page inside your browser and renders them as diagrams. All processing happens locally; the content never leaves your computer.</li>
+  <li><strong>Local settings:</strong> the Extension uses the browser's extension storage (<code>chrome.storage.local</code>) to keep a single boolean: whether "Auto replace source" is on. It stays in your browser and is not synced or uploaded.</li>
+  <li><strong>What we do not collect:</strong> personally identifiable information, accounts, browsing history, cookies, form data, location, usage statistics, crash reports or any analytics. There is no backend server, no account system, and no third-party analytics or advertising code.</li>
+</ul>
+
+<h2>Network connections</h2>
+<p>The diagram engine (Mermaid.js) and the compression library (pako) are bundled in the package. No remote code is loaded. Rendering, copying the image and downloading the PNG all happen locally and generate no network requests.</p>
+<p>The only exception is when you <strong>explicitly</strong> press "Open in Mermaid Live" in the panel: the Extension opens a new tab to the third-party site <code>mermaid.live</code> and places the current Mermaid code, as compressed data, in the URL's <code>#</code> fragment for that site's editor to read. From then on, data handling is governed by that site's own privacy policy and is outside the Extension's control. If you do not want your code to go to an external site, do not use that button.</p>
+
+<h2>Permissions</h2>
+<ul>
+  <li><code>contextMenus</code>: to add the right-click menu entry.</li>
+  <li><code>activeTab</code>, <code>scripting</code>: to access the current tab only when you click the entry, and to inject the content script when needed.</li>
+  <li><code>storage</code>: to keep the single setting described above.</li>
+  <li>Content script on all URLs: because Mermaid code can appear on any website. The content script does not read forms or cookies and never transmits page content.</li>
+</ul>
+
+<h2>Data sharing</h2>
+<p>Because no data is collected, the Extension does not share, sell or transfer user data to any third party.</p>
+
+<h2>Children's privacy</h2>
+<p>The Extension is not directed to children under 13 and does not collect personal data from anyone.</p>
+
+<h2>Changes to this policy</h2>
+<p>If the policy changes materially, we will update the "Last updated" date on this page and mention it in the extension's release notes.</p>
+
+<h2>Contact</h2>
+<p>If you have any questions about this privacy policy, please contact us through the support page on the Chrome Web Store.</p>
+
+</body>
+</html>
